@@ -26,3 +26,4 @@ It displays popular drinks such as bubble tea, milkshake, and coffee, allowing u
 
 ### 🎯 Purpose
 Built as a learning project to practice React components, state management, and UI design.
+# cocodrink_mini_project
